@@ -1,3 +1,29 @@
 {
-    "todos": []
+  "todos": [
+    {
+      "id": "8yBDuT1x8g8",
+      "title": "teste 2",
+      "time": "3",
+      "done": false
+    },
+    {
+      "id": "3fT9gbXAM2g",
+      "title": "teste",
+      "time": "2",
+      "done": false
+    },
+    {
+      "id": "Hc4Te4kg6Lk",
+      "title": "teste 4",
+      "time": "5",
+      "done": false
+    },
+    {
+      "id": "7URfzJKXDtU",
+      "title": "teste 5",
+      "time": "8",
+      "done": false
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
